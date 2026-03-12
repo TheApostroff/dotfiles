@@ -1,0 +1,52 @@
+pane	Cadlix-10	1	1	:*	1	popov-PC	:/home/popov/Documents/university/TWeb/Cadlix	1	zsh	:
+pane	Cadlix-10	2	0	:-	1	popov-PC	:/home/popov/Documents/university/TWeb/Cadlix	1	zsh	:
+pane	MYPROJECTS-8	1	0	:-	1	popov-PC	:/home/popov/MyProjects/utm-orar	1	zsh	:
+pane	MYPROJECTS-8	2	1	:*	1	popov-PC	:/home/popov/MyProjects/utm-orar	1	zsh	:
+pane	PR101_RMQ	1	1	:*	1	popov-PC	:/home/popov/Projects/PR101_GW_RMQ	1	zsh	:
+pane	PR101_RMQ	2	0	:	1	popov-PC	:/home/popov/Projects/PR101_GW_RMQ	1	zsh	:
+pane	PR101_RMQ	3	0	:-	1	popov-PC	:/home/popov	1	zsh	:
+pane	PR102-01	1	0	:	1	popov-PC	:/home/popov/Projects/PR102-01__MurasIT__CORE	1	zsh	:
+pane	PR102-01	2	0	:-	1	popov-PC	:/home/popov/Projects/PR102-01__MurasIT__CORE	1	zsh	:
+pane	PR102-01	3	1	:*	1	popov-PC	:/home/popov/Projects/PR102-01__MurasIT__CORE	1	zsh	:
+pane	PR102-01_FileReports	1	1	:*	1	popov-PC	:/home/popov/Projects/PR102-01__MurasIT__FileReports	1	zsh	:
+pane	PR102-01_FileReports	2	0	:	1	popov-PC	:/home/popov/Projects/PR102-01__MurasIT__FileReports	1	zsh	:
+pane	PR102-01_FileReports	3	0	:-	1	popov-PC	:/home/popov/Projects/PR102-01__MurasIT__FileReports	1	zsh	:
+pane	PR102-01_HPAPI	1	1	:*	1	popov-PC	:/home/popov/Projects/PR102-01__MurasIT__HPAPI	1	zsh	:
+pane	PR102-01_HPAPI	2	0	:-	1	popov-PC	:/home/popov/Projects/PR102-01__MurasIT__HPAPI	1	zsh	:
+pane	PR103	1	0	:	1	popov-PC	:/home/popov/Projects/PR103-API_GW	1	zsh	:
+pane	PR103	2	0	:-	1	popov-PC	:/home/popov/Projects/PR103-API_GW	1	zsh	:
+pane	PR103	3	1	:*	1	popov-PC	:/home/popov/Projects/PR103-API_GW	1	zsh	:
+pane	PR103-02__VASMS_PortareMD-9	1	1	:*	1	Gi=1,a=q	:/home/popov/Projects/PR103-02__VASMS__PortareMD	1	zsh	:
+pane	PR103-02__VASMS_PortareMD-9	2	0	:-	1	popov-PC	:/home/popov/Projects/PR103-02__VASMS__PortareMD	1	zsh	:
+pane	PR103-02__VASMS_PortareMD-9	3	0	:	1	popov-PC	:/home/popov/Projects/PR103-02__VASMS__PortareMD	0	zsh	:
+pane	PR103-02__VASMS_PortareMD-9	3	0	:	2	popov-PC	:/home/popov/Projects/PR103-02__VASMS__PortareMD	1	zsh	:
+pane	PR103_CORE	1	1	:*	1	popov-PC	:/home/popov/Projects/PR103-CORE	1	zsh	:
+pane	PR103_CORE	2	0	:-	1	popov-PC	:/home/popov/Projects/PR103-CORE	1	zsh	:
+pane	test	1	1	:*	1	popov-PC	:/home/popov/Tests	1	zsh	:
+pane	test	2	0	:-	1	popov-PC	:/home/popov/Tests	1	zsh	:
+window	Cadlix-10	1	:zsh	1	:*	cbbe,192x57,0,0,1	:
+window	Cadlix-10	2	:zsh	0	:-	cbbf,192x57,0,0,2	:
+window	MYPROJECTS-8	1	:zsh	0	:-	cbc0,192x57,0,0,3	:
+window	MYPROJECTS-8	2	:zsh	1	:*	cbc1,192x57,0,0,4	:
+window	PR101_RMQ	1	:zsh	1	:*	cbc2,192x57,0,0,5	:
+window	PR101_RMQ	2	:zsh	0	:	cbc3,192x57,0,0,6	:
+window	PR101_RMQ	3	:zsh	0	:-	cbc4,192x57,0,0,7	:
+window	PR102-01	1	:zsh	0	:	cbc5,192x57,0,0,8	:
+window	PR102-01	2	:zsh	0	:-	cbc6,192x57,0,0,9	:
+window	PR102-01	3	:zsh	1	:*	660f,192x57,0,0,10	:
+window	PR102-01_FileReports	1	:zsh	1	:*	6610,192x57,0,0,11	:
+window	PR102-01_FileReports	2	:zsh	0	:	6611,192x57,0,0,12	:
+window	PR102-01_FileReports	3	:zsh	0	:-	6612,192x57,0,0,13	:
+window	PR102-01_HPAPI	1	:zsh	1	:*	6613,192x57,0,0,14	:
+window	PR102-01_HPAPI	2	:zsh	0	:-	6614,192x57,0,0,15	:
+window	PR103	1	:zsh	0	:	6615,192x57,0,0,16	:
+window	PR103	2	:zsh	0	:-	6616,192x57,0,0,17	:
+window	PR103	3	:zsh	1	:*	6617,192x57,0,0,18	:
+window	PR103-02__VASMS_PortareMD-9	1	:zsh	1	:*	6618,192x57,0,0,19	:
+window	PR103-02__VASMS_PortareMD-9	2	:zsh	0	:-	e60f,192x57,0,0,20	:
+window	PR103-02__VASMS_PortareMD-9	3	:logs	0	:	3978,192x57,0,0[192x28,0,0,21,192x28,0,29,22]	off
+window	PR103_CORE	1	:zsh	1	:*	e612,192x57,0,0,23	:
+window	PR103_CORE	2	:zsh	0	:-	e613,192x57,0,0,24	:
+window	test	1	:zsh	1	:*	e614,192x57,0,0,25	:
+window	test	2	:zsh	0	:-	e615,192x57,0,0,26	:
+state	PR103	Cadlix-10
